@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: monospace;
+    background: radial-gradient(circle, #1a1a2e, #16213e);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    color: #fff;
+    padding: 30px;    
+}
+
+.grid-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: moveGrid 8s linear infinite;
+    z-index: -1;
+}
+
+.main-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.form-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+    width: 420px;
+    height: auto;
+    backdrop-filter: blur(8px);
+}
+
+.neon-title h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+
+.neon-title p {
+    text-align: center;
+    color: #ccc;
+    font-size: 1.2rem;
+    margin-top: 4px;
+}
+
+.form-group {
+    text-align: left;
+    margin: 12px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #2fc9ef;
+    display: flex;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    color: #;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 6px;
+}
+
+.radio-group label, .checkbox-group label {
+    font-size: 1.2rem;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding-top: 0;
+}
+
+.radio-group input, .checkbox-group input {
+    width: 14px;
+    height: 14px;
+    color: #2fc9ef;
+    margin-right: 5px;
+}
+
+input[type="checkbox"]:checked {
+  accent-color: #2fc9ef; 
+}
+
+input[type="radio"]:checked {
+  accent-color: #2fc9ef; 
+}
+.upload-box {
+    border: 2px dashed rgba(0, 255, 255, 0.4);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.05);
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    background: rgba(0, 255, 255, 0.1);
+}
+
+.upload-icon {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.upload-text {
+    color: #00ffff;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.upload-note {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+.preview-image {
+    display: none;
+    width: 90px;
+    height: 90px;
+    margin-top: 8px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 8px #00ffff;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00ffff;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    margin-top: 18px;
+}
+
+.submit-btn:hover {
+    background: #00cccc;
+    transform: scale(1.05);
+}
+
+.profile-card {
+  display: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.4);
+  width: 420px;
+  padding: 35px 25px;
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 0.6s ease;
+  transition: transform 0.3s ease;
+}
+
+.profile-header {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+  letter-spacing: 1px;
+}
+
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-content h2 {
+  font-size: 1.6rem;
+  color: #00e6e6;
+  text-shadow: 0 0 8px #00ffff;
+  margin-top: 10px;
+}
+
+.profile-content p {
+  font-size: 1.2rem;
+  color: #e6e6e6;
+  margin: 6px 0;
+}
+
+.profile-content strong {
+  color: #00ffff;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00ffff;
+  margin-bottom: 12px;
+  animation: pulse 2s infinite alternate;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}

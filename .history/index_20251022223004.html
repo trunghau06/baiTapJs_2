@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Profile Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+        <div class="form-container">
+            <h2>📋 Đăng Ký Thông Tin</h2>
+            <form id="profileForm">
+                <div class="form-group">
+                    <label for="fullName">Họ và Tên *</label>
+                    <input type="text" id="fullName" required placeholder="Nhập họ và tên">
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Tuổi *</label>
+                    <input type="number" id="age" required min="1" max="120" placeholder="Nhập tuổi">
+                </div>
+
+                <div class="form-group">
+                    <label>Giới Tính *</label>
+                    <div class="radio-group">
+                        <label class="radio-item">
+                            <input type="radio" name="gender" value="Nam" required>
+                            <span>Nam</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="gender" value="Nữ">
+                            <span>Nữ</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="gender" value="Khác">
+                            <span>Khác</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="university">Trường Đại Học *</label>
+                    <select id="university" required>
+                        <option value="">-- Chọn trường --</option>
+                        <option value="Đại học Bách Khoa">Đại học Bách Khoa</option>
+                        <option value="Đại học Khoa học Tự nhiên">Đại học Khoa học Tự nhiên</option>
+                        <option value="Đại học Kinh tế">Đại học Kinh tế</option>
+                        <option value="Đại học FPT">Đại học FPT</option>
+                        <option value="Đại học Công nghệ">Đại học Công nghệ</option>
+                        <option value="Đại học Ngoại thương">Đại học Ngoại thương</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Sở Thích</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="hobbies" value="Đọc sách">
+                            <span>Đọc sách</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="hobbies" value="Thể thao">
+                            <span>Thể thao</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="hobbies" value="Du lịch">
+                            <span>Du lịch</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="hobbies" value="Âm nhạc">
+                            <span>Âm nhạc</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="hobbies" value="Game">
+                            <span>Game</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="hobbies" value="Nấu ăn">
+                            <span>Nấu ăn</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Ảnh Cá Nhân</label>
+                    <div class="image-upload" onclick="document.getElementById('imageInput').click()">
+                        <div class="upload-icon">📷</div>
+                        <p>Click để chọn ảnh</p>
+                        <img id="imagePreview" class="image-preview" alt="Preview">
+                        <input type="file" id="imageInput" accept="image/*">
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">✨ Tạo Profile</button>
+            </form>
+        </div>
+
+        <div class="card-container">
+            <h2>👤 Profile Card</h2>
+            <div id="profileCard">
+                <div class="placeholder-text">
+                    Điền thông tin và nhấn Submit<br>để xem Profile Card của bạn! 🎉
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

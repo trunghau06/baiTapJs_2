@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="main-container">
+    <div class="form-box">
+      <div class="neon-title">
+        <h2>Nhập Thông Tin</h2>
+        <p>Điền thông tin vào profile</p>
+      </div>
+
+      <form id="infoForm">
+        <div class="form-group">
+          <label for="fullName">Họ và Tên</label>
+          <input type="text" id="fullName" required placeholder="Nguyen Van A" />
+        </div>
+
+        <div class="form-group">
+          <label for="age">Tuổi</label>
+          <input type="number" id="age" required min="1" max="120" placeholder="25" />
+        </div>
+
+        <div class="form-group">
+            <label>Giới Tính </label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="male" required>Nam</label>
+                <label><input type="radio" name="gender" value="female">Nữ</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="university">Trường Đại Học</label>
+            <select id="university" required>
+                <option value="">-- Chọn Trường --</option>
+                <option value="Đại học Công Nghiệp TP.HCM">Đại học Công Nghiệp TP.HCM</option>
+                <option value="Đại học Khoa Học Tự Nhiên">Đại học Khoa Học Tự Nhiên</option>
+                <option value="Đại học Bách Khoa">Đại học Bách Khoa</option>
+                <option value="Đại học Ngoại Thương">Đại học Ngoại Thương</option>
+                <option value="Đại học Sư Phạm Kỹ Thuật">Đại học Sư Phạm Kỹ Thuật</option>
+            </select>
+        </div>
+
+
+        <div class="form-group">
+            <label>Sở Thích</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" value="Reading">Học Bài</label>
+                <label><input type="checkbox" value="Coding">Chơi Game</label>
+                <label><input type="checkbox" value="Music">Đá bóng</label>
+                <label><input type="checkbox" value="Gaming">Đánh cầu</label>
+            </div>
+        </div>
+
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+
+    <div class="profile-card" id="profileCard" style="display: none;">
+    <div class="profile-header">✨ PROFILE CARD ✨</div>
+    <div class="profile-content" id="profileContent"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
